@@ -38,8 +38,22 @@ With user-friendly scalable open source tools, such as the OpenFlexure microscop
     <td width="50%"><img src="/assets/images/TL6.gif" width="100%">
 </td>
 </tr>
-
-
+ <tr>
+    <td width="50%"><img src="/assets/images/KHS_2026_03_13_gif1.gif" width="100%">
+</td>
+    <td width="50%"><img src="/assets/images/KHS_2026_03_13_gif2.gif" width="100%">
+</td>
+</tr>
+<tr>
+    <td width="50%"><img src="/assets/images/2025_FestOfNat_1.gif" width="100%">
+</td>
+    <td width="50%"><img src="/assets/images/2025_FestOfNat_2.gif" width="100%">
+</td>
+</tr>
+<tr>
+    <td width="50%"><img src="/assets/images/2025_FestOfNat_3.gif" width="100%">
+</td>
+</tr>
 </table>
 <br>
 <strong>This webpage, with all its contents, is to be considered under construction and not a final product.</strong>
