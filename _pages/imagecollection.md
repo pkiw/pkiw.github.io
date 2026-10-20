@@ -53,6 +53,13 @@ With user-friendly scalable open source tools, such as the OpenFlexure microscop
 <tr>
     <td width="50%"><img src="/assets/images/2025_FestOfNat_3.gif" width="100%">
 </td>
+</td>
+    <td width="50%"><img src="/assets/images/spyk2_tard.gif" width="100%">
+</td>
+</tr>
+<tr>
+	<td width="50%"><img src="/assets/images/spyk2_euglena.gif" width="100%">
+</td>
 </tr>
 </table>
 <br>
